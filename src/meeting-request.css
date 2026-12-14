@@ -1,0 +1,13 @@
+.draft-request { overflow-wrap:anywhere; }
+.draft-delivery {
+  background: var(--color-accent-soft);
+  padding: var(--space-sm);
+  color: var(--color-ink);
+  border-radius:var(--radius-control);
+  font-size:var(--text-sm);
+  line-height:1.55;
+}
+.draft-delivery strong { display:block; color:var(--color-accent); }
+.draft-delivery code { user-select:all; font-weight:650; }
+.draft-delivery .model { margin-bottom:0; }
+.draft-request .library-detail-actions { margin-top:var(--space-xs); }

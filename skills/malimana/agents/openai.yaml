@@ -1,0 +1,4 @@
+interface:
+  display_name: "Malimana"
+  short_description: "공유 자막으로 회의록·교육·강연 노트 작성, 요청 시 저장된 M4A 재전사와 정밀 분석"
+  default_prompt: "$malimana 공유한 기록을 읽고 한국어 노트를 작성해 주세요. 앱에 대기 중인 요청이 있으면 그 유형에 맞춰 초안을 전달해 주세요."

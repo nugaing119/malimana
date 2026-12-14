@@ -1,0 +1,53 @@
+[package]
+name = "malimana"
+version = "0.1.51"
+edition = "2021"
+publish = false
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[target.'cfg(target_os = "macos")'.build-dependencies]
+cc = "1"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+security-framework = "3"
+
+[dependencies]
+bytemuck = "1"
+regex = "1"
+tauri = { version = "2", features = [] }
+rfd = "0.15"
+hound = "3.5"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+axum = "0.8"
+hyper = { version = "1", features = ["http1", "server"] }
+hyper-util = { version = "0.1", features = ["tokio", "service"] }
+tokio = { version = "1", features = ["fs", "io-util", "net", "sync", "time", "process", "rt-multi-thread", "macros"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "multipart", "rustls-tls"] }
+base64 = "0.22"
+futures-util = { version = "0.3", features = ["sink"] }
+tokio-tungstenite = { version = "0.28", features = ["rustls-tls-native-roots"] }
+tempfile = "3"
+uuid = { version = "1", features = ["v4"] }
+rusqlite = { version = "0.37", features = ["bundled", "functions"] }
+sha2 = "0.11"
+hex = "0.4"
+thiserror = "2"
+unicode-normalization = "0.1"
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+rmcp = { version = "3.12.1", default-features = false, features = ["macros", "server", "transport-io"] }
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
+
+[dev-dependencies]
+tokio = { version = "1", features = ["test-util"] }
+
+# Model fingerprints cover multi-gigabyte files, including in local development builds.
+[profile.dev.package.sha2]
+opt-level = 3

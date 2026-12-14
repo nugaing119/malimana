@@ -1,0 +1,18 @@
+.export-name {
+  margin-block: var(--space-sm);
+  border-top: 1px solid var(--color-rule);
+  padding-top: var(--space-xs);
+  min-width: 0;
+}
+.export-name-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font-variant-numeric: tabular-nums;
+}
+.export-name-row > input { flex: 1; min-width: 0; }
+.export-name-row > span { color: var(--color-muted); }
+.export-name p, .export-result { overflow-wrap: anywhere; }
+.export-name .model { margin: var(--space-xs) 0; line-height: 1.45; }
+.export-result { white-space: normal; }
+.library-export .export-result:not(:empty) { max-width: 25rem; }

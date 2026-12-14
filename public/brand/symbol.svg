@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 108">
+<title>malimana brand symbol</title>
+<defs><linearGradient id="bubble" x1="0" y1="0.90" x2="1" y2="0.08" gradientUnits="objectBoundingBox"><stop stop-color="#1455D8"/><stop offset="0.49" stop-color="#247FCB"/><stop offset="1" stop-color="#48BDAE"/></linearGradient></defs>
+<path d="M7 45C7 24 24 7 46 7H98C120 7 137 24 137 46C137 68 120 85 98 85H41L12 100C9 102 7 100 7 96Z" fill="url(#bubble)"/>
+<g fill="none" stroke="#FFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="8.5"><path d="M31 62V38 M31 48C31 33 52 33 52 48V62 M52 48C52 33 73 33 73 48V62"/><path d="M89 44V54 M102 36V63 M115 44V54" stroke-width="6.3"/></g>
+</svg>

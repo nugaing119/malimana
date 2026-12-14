@@ -1,0 +1,16 @@
+Azure | Azure | 애저, 애져, 아주어
+Entra ID | Entra ID | 엔트라 ID, 엔트라 아이디
+IdP | IdP | 아이디피, 아이디 피
+Keycloak | Keycloak | 키클록, 키클럭, 키클러, 키컬러, 키클로크
+OCI | OCI | 오시아이
+IAM | IAM | 아이에이엠
+OAuth 2.0 | OAuth 2.0 | 오어스 2.0, 오쓰 2.0, 오스 2.0
+SSO | SSO | 에스에스오
+SAML | SAML | 새멀, 에스에이엠엘
+OIDC | OIDC | 오아이디씨
+MFA | MFA | 엠에프에이
+액세스 토큰 | Access Token | 억세 토큰, 업셋 토큰, 엑세스 토큰
+인증 코드 | Authorization Code | 오소리제이션 코드, 어소리제이션 코드
+테넌시 | Tenancy | 테넌씨
+온프레미스 | On-premises | 온프레임, 온프렘, 언프링
+MCP | MCP | 엠씨피, 엠시피

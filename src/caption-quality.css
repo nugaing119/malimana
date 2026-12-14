@@ -1,0 +1,90 @@
+.caption-pane .add-caption-term {
+  padding: 2px 5px;
+  margin-inline-start: -5px;
+  font-size: var(--text-sm);
+  color: var(--color-accent);
+  border-radius: 5px;
+}
+.caption-pane .add-caption-term:hover {
+  background: var(--color-accent-soft);
+}
+.quick-term fieldset {
+  display: grid;
+  gap: var(--space-sm);
+  border: none;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.quick-term .term-source,
+.quick-term .term-preview {
+  margin: 0;
+  border-radius: var(--radius-control);
+  padding: var(--space-sm);
+  overflow-wrap: anywhere;
+  background: var(--color-paper-2);
+  max-height: 8rem;
+  overflow: auto;
+}
+.quick-term .term-preview {
+  background: var(--color-accent-soft);
+}
+.term-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-sm);
+}
+.hint-mode {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  font-size: var(--text-sm);
+}
+.hint-mode small {
+  color: var(--color-muted);
+}
+.refinement-panel label {
+  display: grid;
+  gap: var(--space-2xs);
+  min-width: 0;
+  font-size: var(--text-sm);
+}
+.refinement-panel select,
+.quick-term select {
+  width: 100%;
+  min-width: 0;
+  padding: 6px;
+  background: var(--color-sheet);
+  border: 1px solid var(--color-field);
+  border-radius: var(--radius-control);
+  color: var(--color-ink);
+}
+.library-detail .refinement-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-xs);
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.refinement-panel .model, .refinement-panel h2 { margin: 0; }
+.caption-pane .caption-comparison .caption-line { grid-template-columns: 3rem minmax(0, 1fr); }
+.caption-comparison {
+  margin-top: var(--space-xs);
+  padding-top: var(--space-xs);
+  border-top: 1px solid var(--color-rule);
+}
+.caption-comparison:empty {
+  display: none;
+}
+.caption-comparison .caption-label {
+  color: var(--color-accent);
+}
+.quality-warning {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 2px 8px;
+  border-radius: 5px;
+  background: var(--color-warning-soft);
+  color: var(--speaker-orange-ink);
+}

@@ -1,0 +1,111 @@
+.meeting-options,
+.meeting-status,
+.caption-modes,
+.model-manage {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-xs) var(--space-sm);
+  color: var(--color-ink-2);
+  font-size: var(--text-sm);
+  overflow-wrap: anywhere;
+}
+.meeting-options {
+  border-block-start: 1px solid var(--color-rule);
+  padding-block-start: var(--space-sm);
+}
+.meeting-options label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+.meeting-options p {
+  width: 100%;
+  margin: 0;
+  color: var(--color-muted);
+}
+.caption-modes .minor[aria-pressed="true"] {
+  color: var(--color-accent);
+  background: var(--color-accent-soft);
+}
+.meeting-status {
+  margin-block: var(--space-2xs);
+}
+.recovery {
+  padding: var(--space-xs) var(--gutter);
+  background: var(--color-warning-soft);
+}
+main:has(> .recovery) {
+  display: flex;
+  flex-direction: column;
+}
+main:has(> .recovery) > .workspace-content {
+  min-height: 0;
+  flex: 1;
+}
+.library-notes {
+  overflow-wrap: anywhere;
+}
+.library-notes summary {
+  cursor: pointer;
+  color: var(--color-accent);
+  font-weight: 600;
+}
+.library-notes h3 {
+  margin: var(--space-sm) 0 0;
+}
+.library-notes ul {
+  padding-inline-start: 1.1em;
+  margin: var(--space-2xs) 0;
+}
+.library-notes li {
+  margin-block-end: var(--space-xs);
+}
+.library-notes small {
+  display: block;
+  color: var(--color-muted);
+}
+.live-timing {
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+@container (min-width: 45rem) {
+  .library-detail:has(.library-notes details[open]) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+.library-notes details[open] {
+  line-height: 1.55;
+  word-break: keep-all;
+}
+.note-brief {
+  background: var(--color-accent-soft);
+  padding: var(--space-sm);
+  border-radius: var(--radius-control);
+}
+.note-brief h3 {
+  margin-top: 0;
+  color: var(--color-accent);
+}
+.note-brief :is(button, div) {
+  display: grid;
+  width: 100%;
+  grid-template-columns: auto minmax(0,1fr) auto;
+  gap: var(--space-xs);
+  align-items: baseline;
+  padding: var(--space-xs) 0;
+  text-align: start;
+  color: var(--color-ink);
+  border: 0;
+  background: transparent;
+  font: inherit;
+  font-size: var(--text-sm);
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.note-brief strong, .note-brief small {color: var(--color-accent);}
+.note-brief button:hover span {text-decoration: underline;}
+.note-topic h3 {padding-block-start: var(--space-xs);}
+.note-topic li + li {padding-block-start: var(--space-xs);}

@@ -1,0 +1,13 @@
+bin/nemo-speech
+lib/libggml-base.0.dylib
+lib/libggml-blas.0.dylib
+lib/libggml-cpu.0.dylib
+lib/libggml-metal.0.dylib
+lib/libggml.0.dylib
+lib/libllama-common.0.dylib
+lib/libllama.0.dylib
+lib/libnemo_speech_asr.dylib
+lib/libnemo_speech_nmt.dylib
+lib/libnemo_speech_speechlm.dylib
+lib/libnemo_speech_text_normalization.dylib
+lib/libnemo_speech_tts.1.dylib

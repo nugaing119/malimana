@@ -1,0 +1,7 @@
+Qwen3.5-2B by the Qwen team
+https://huggingface.co/Qwen/Qwen3.5-2B
+
+The included weights are the Q4_K_M quantization published by Unsloth.
+https://huggingface.co/unsloth/Qwen3.5-2B-GGUF/tree/f6d5376be1edb4d416d56da11e5397a961aca8ae
+
+See Qwen-LICENSE for the Apache License, Version 2.0.

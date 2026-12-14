@@ -1,0 +1,12 @@
+DGX Spark | DGX Spark | 디지엑스 스파크, 디지엑스스파크, DGX 스파크, DGX스파크
+DeepSeek | DeepSeek | 딥시크, 딥식
+Redis | Redis | 레디스
+Kubernetes | Kubernetes | 쿠버네티스, 쿠버네티즈
+Docker | Docker | 도커
+PostgreSQL | PostgreSQL | 포스트그레SQL, 포스트그레스큐엘
+GitHub | GitHub | 깃허브, 깃헙
+Whisper | Whisper | 위스퍼
+GPU | GPU | 지피유
+VRAM | VRAM | 브이램
+API | API | 에이피아이
+프리필 | prefill | 프리 필

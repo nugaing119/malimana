@@ -1,0 +1,10 @@
+segmentation.onnx — pyannote/segmentation-3.0, © 2022 CNRS, MIT.
+https://huggingface.co/pyannote/segmentation-3.0
+ONNX conversion distributed by sherpa-onnx, speaker-segmentation-models.
+SHA-256 220ad67ca923bef2fa91f2390c786097bf305bceb5e261d4af67b38e938e1079
+
+embedding.onnx — CAM++ advanced, iic / Alibaba 3D-Speaker, Apache-2.0.
+https://modelscope.cn/models/iic/speech_campplus_sv_zh_en_16k-common_advanced
+Unmodified ONNX export from sherpa-onnx, speaker-recongition-models,
+3dspeaker_speech_campplus_sv_zh_en_16k-common_advanced.onnx.
+SHA-256 53cab20ba8f2eb2f6e2d89ecc18e88ef3222169b61b4419cbc13666744a4574b

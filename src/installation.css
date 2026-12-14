@@ -1,0 +1,126 @@
+.install-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  flex-wrap: wrap;
+}
+.install-row h2 {
+  margin: 0 auto 0 0;
+}
+.install-storage,
+.update-protection,
+.processing-privacy,
+.install-confirm {
+  border: 1px solid var(--color-rule);
+  border-radius: var(--radius-sheet);
+  padding: var(--space-md);
+  background: var(--color-sheet);
+  font-size: var(--text-sm);
+  margin-block: var(--space-sm);
+  overflow-wrap: anywhere;
+}
+.install-usage {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr));
+  gap: var(--space-sm);
+  margin-block: var(--space-sm);
+}
+.install-usage dt {
+  color: var(--color-muted);
+}
+.install-usage dd {
+  margin: 0;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+.install-storage p,
+.update-protection p,
+.processing-privacy p,
+.install-confirm p {
+  margin-block: var(--space-xs);
+}
+.processing-privacy summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.processing-privacy dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  padding-block: var(--space-xs);
+  border-bottom: 1px solid var(--color-rule);
+}
+.processing-privacy dd {
+  margin: 0;
+  text-align: right;
+}
+.update-protection h3 {
+  margin: 0;
+}
+.caption-setup .setup-steps li {
+  padding-block: var(--space-sm);
+}
+.caption-setup .setup-actions {
+  margin-top: var(--space-sm);
+}
+.setup-permissions {
+  align-self: center;
+  display: grid;
+  gap: var(--space-xs);
+}
+.setup-state {
+  font-size: var(--text-sm);
+  color: var(--color-ink-2);
+  margin: var(--space-sm) 0 0;
+}
+.setup-device .setup-space {
+  color: var(--color-ink);
+}
+.install-confirm {
+  background: var(--color-paper-2);
+}
+.live-privacy {
+  font-size: var(--text-sm);
+  margin: 0;
+  color: var(--color-ink-2);
+}
+.live-privacy strong,
+.setup-state strong {
+  color: var(--color-accent);
+}
+.live-privacy.external {
+  background: var(--color-warning-soft);
+  border-radius: var(--radius-control);
+  padding: var(--space-xs) var(--space-sm);
+}
+.setup-alert {
+  background: var(--color-warning-soft);
+  font-size: var(--text-sm);
+  padding: var(--space-sm);
+  border-radius: var(--radius-control);
+}
+.caption-setup .setup-steps .minor {
+  white-space: normal;
+}
+.caption-setup .setup-steps .setup-permissions {
+  flex: 0 1 auto;
+  max-width: 12rem;
+}
+@media (max-height: 760px) {
+  .caption-setup {
+    margin-block: 0;
+  }
+  .caption-setup .setup-device {
+    padding: var(--space-xs) var(--space-md);
+  }
+  .caption-setup .setup-device img {
+    width: 60px;
+    height: 60px;
+  }
+  .caption-setup .setup-steps li {
+    padding-block: var(--space-xs);
+  }
+  .caption-setup .heading {
+    margin-bottom: var(--space-sm);
+  }
+}

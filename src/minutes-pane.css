@@ -1,0 +1,167 @@
+.meeting-minutes-pane .meeting-minutes {
+  min-width: 0;
+  margin: 0;
+  padding: var(--space-md) var(--space-md) var(--space-20);
+  border: 0;
+  border-radius: 0;
+  container: minutes / inline-size;
+  overflow-wrap: anywhere;
+}
+
+.minutes-header,
+.minutes-title,
+.minutes-header-actions,
+.minutes-management {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+}
+
+.minutes-header { justify-content: space-between; }
+.minutes-title h2 { margin: 0; font-size: 17px; line-height: 1.4; }
+.minutes-state, .minutes-count {
+  color: var(--color-accent);
+  font-size: 12px;
+  font-weight: 650;
+}
+.minutes-state {
+  padding: 0 var(--space-xs);
+  border-radius: 5px;
+  background: var(--color-accent-soft);
+}
+
+.meeting-minutes .minutes-header-actions { margin: 0; gap: var(--space-2xs); }
+.minutes-header-actions button {
+  max-width: 100%;
+  min-height: 32px;
+  padding: var(--space-2xs) var(--space-xs);
+  font-size: 12px;
+  white-space: normal;
+}
+
+.minutes-management {
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-block: var(--space-xs) var(--space-md);
+  padding-block-end: var(--space-xs);
+  border-block-end: 1px solid var(--color-rule);
+}
+.minutes-management details { max-width: 100%; }
+.minutes-management summary {
+  width: fit-content;
+  padding: var(--space-2xs) 0;
+  color: var(--color-muted);
+  cursor: pointer;
+  font-size: 13px;
+}
+.minutes-management details[open] { flex-basis: 100%; }
+.minutes-management details[open] summary { color: var(--color-ink); font-weight: 600; }
+.minutes-management .asr-status { margin: var(--space-xs) 0; }
+.minutes-export button { white-space: nowrap; }
+.minutes-management .minor { min-height: 32px; padding: var(--space-2xs) var(--space-xs); }
+
+.minutes-sections { display: grid; gap: var(--space-lg); }
+.minutes-section { min-width: 0; }
+.minutes-section h3 {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-xs);
+  margin: 0 0 var(--space-xs);
+  font-size: 15px;
+}
+.minutes-section-summary {
+  padding: var(--space-sm);
+  border-radius: var(--radius-control);
+  background: var(--color-accent-soft);
+}
+.minutes-section-summary h3 { color: var(--color-accent-hover); }
+.minutes-items { list-style: none; padding: 0; margin: 0; }
+.meeting-minutes .minutes-item {
+  min-width: 0;
+  margin: 0;
+  padding-block: var(--space-xs);
+}
+.minutes-item + .minutes-item { border-block-start: 1px solid var(--color-rule); }
+.minutes-item:first-child { padding-block-start: 0; }
+.minutes-item:last-child { padding-block-end: 0; }
+.minutes-item .minutes-item-text {
+  margin: 0;
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+.minutes-section-decision .minutes-item-text { font-weight: 550; }
+.meeting-minutes .minutes-sources { gap: var(--space-2xs) var(--space-xs); }
+.meeting-minutes .minutes-citation {
+  max-width: 100%;
+  min-height: 32px;
+  padding: var(--space-2xs);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--color-accent-hover);
+  font-size: 12px;
+  font-weight: 550;
+  line-height: 1.45;
+  text-align: start;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.minutes-citation time {
+  padding: 0 var(--space-2xs);
+  border-radius: 3px;
+  background: var(--color-accent-soft);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.minutes-section-summary .minutes-citation time { background: var(--color-sheet); }
+.meeting-minutes .minutes-citation:hover:not(:disabled),
+.meeting-minutes .minutes-citation[aria-current] {
+  color: var(--color-accent-hover);
+  background: var(--color-accent-soft);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.meeting-minutes .minutes-citation:disabled { color: var(--color-muted); }
+.minutes-facts,
+.minutes-facts > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-2xs);
+}
+.minutes-facts {
+  gap: var(--space-2xs) var(--space-md);
+  margin: var(--space-2xs) 0 0;
+  color: var(--color-ink-2);
+  font-size: 12px;
+}
+.minutes-facts > div, .minutes-facts dd { min-width: 0; max-width: 100%; }
+.minutes-facts dt { color: var(--color-muted); }
+.minutes-facts dd { margin: 0; }
+
+.meeting-minutes .minutes-evidence {
+  margin: var(--space-xs) 0 0;
+  padding: var(--space-xs) var(--space-sm);
+  border: 1px solid var(--color-rule);
+  border-radius: var(--radius-control);
+  background: var(--color-paper);
+  font-size: 13px;
+}
+.minutes-evidence strong { color: var(--color-ink-2); font-size: 12px; }
+.minutes-evidence p { margin: var(--space-2xs) 0 var(--space-xs); }
+.meeting-minutes .minutes-empty { margin-block: var(--space-md); color: var(--color-muted); }
+.meeting-minutes .minutes-warning { border-radius: var(--radius-control); font-size: 13px; }
+.meeting-minutes .minutes-editor :is(input, select, textarea, button) { max-width: 100%; min-width: 0; }
+
+@container minutes (min-width: 360px) {
+  .minutes-section:not(.minutes-section-summary) .minutes-item:has(.minutes-sources > :only-child) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: var(--space-xs);
+    align-items: baseline;
+  }
+  .minutes-section:not(.minutes-section-summary) .minutes-sources:has(> :only-child) { margin: 0; }
+  .minutes-facts, .minutes-evidence { grid-column: 1 / -1; }
+}

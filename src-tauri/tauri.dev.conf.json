@@ -1,0 +1,14 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Malimana Dev",
+  "identifier": "app.malimana.desktop.dev",
+  "build": {
+    "beforeDevCommand": "npm run dev:frontend",
+    "devUrl": "http://127.0.0.1:5173"
+  },
+  "app": {
+    "security": {
+      "devCsp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self' ipc: http://ipc.localhost ws://127.0.0.1:5173; img-src 'self' data:; object-src 'none'; frame-src 'none'; base-uri 'none'"
+    }
+  }
+}

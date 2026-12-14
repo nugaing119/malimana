@@ -1,0 +1,17 @@
+Oracle | Oracle | 오라클
+SQLcl | SQLcl | SQL CL, 에스큐엘 씨엘
+SQL | SQL | 에스큐엘
+PL/SQL | PL/SQL | 피엘에스큐엘
+DB | DB | 디비
+DBA | DBA | 디비에이
+ADB | ADB | 에이디비
+VPD | VPD | 브이피디
+APEX | APEX | 에이펙스
+OCI | OCI | 오시아이
+IAM | IAM | 아이에이엠
+MCP | MCP | 엠씨피, 엠시피
+PostgreSQL | PostgreSQL | 포스트그레SQL, 포스트그레스큐엘
+MySQL | MySQL | 마이에스큐엘
+데이터 롤 | Data Role | 데이터롤
+데이터 그랜트 | Data Grant | 데이터그랜트
+온프레미스 | On-premises | 온프레임, 온프렘

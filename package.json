@@ -1,0 +1,27 @@
+{
+  "name": "malimana",
+  "version": "0.1.51",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.32.1",
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "test:caption-citation": "node tests/caption-citation/run.mjs",
+    "dev": "tauri dev --config src-tauri/tauri.dev.conf.json",
+    "dev:frontend": "vite",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2",
+    "react": "^19",
+    "react-dom": "^19",
+    "react-virtuoso": "4.18.24"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "~5.9.3",
+    "vite": "^7"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Malimana",
+  "version": "0.1.51",
+  "identifier": "app.malimana.desktop",
+  "build": { "frontendDist": "../dist" },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Malimana",
+        "width": 1020,
+        "height": 720,
+        "minWidth": 660,
+        "minHeight": 580,
+        "backgroundThrottling": "disabled"
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self'; connect-src ipc: http://ipc.localhost; img-src 'self' data:; object-src 'none'; frame-src 'none'; base-uri 'none'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["app"],
+    "icon": ["icons/icon.icns", "icons/icon.png"],
+    "resources": {
+      "resources/ko.lproj/InfoPlist.strings": "ko.lproj/InfoPlist.strings",
+      "../.local/engine/llama-server": "engine/llama-server",
+      "../.local/engine/libllama-server-impl.dylib": "engine/libllama-server-impl.dylib",
+      "../.local/engine/libllama-common.1.dylib": "engine/libllama-common.1.dylib",
+      "../.local/engine/libllama.1.dylib": "engine/libllama.1.dylib",
+      "../.local/engine/libmtmd.1.dylib": "engine/libmtmd.1.dylib",
+      "../.local/engine/libggml.1.dylib": "engine/libggml.1.dylib",
+      "../.local/engine/libggml-base.1.dylib": "engine/libggml-base.1.dylib",
+      "../.local/engine/libggml-metal.1.dylib": "engine/libggml-metal.1.dylib",
+      "../.local/engine/libggml-blas.1.dylib": "engine/libggml-blas.1.dylib",
+      "../.local/engine/libggml-cpu.1.dylib": "engine/libggml-cpu.1.dylib",
+      "../.local/engine/libggml-rpc.1.dylib": "engine/libggml-rpc.1.dylib",
+      "../.local/engine/LICENSE": "engine/LICENSE",
+      "../.local/engine/asr/whisper-live": "engine/asr/whisper-live",
+      "../.local/engine/asr/ggml-silero-v6.2.0.bin": "engine/asr/ggml-silero-v6.2.0.bin",
+      "../.local/engine/asr/silero-vad-LICENSE": "engine/asr/silero-vad-LICENSE",
+      "../.local/engine/asr/apple-speech-live": "engine/asr/apple-speech-live",
+      "../.local/engine/asr/cohere/": "engine/asr/cohere/",
+      "../.local/engine/asr/LICENSE": "engine/asr/LICENSE",
+      "../native/licenses/react-virtuoso-LICENSE": "licenses/react-virtuoso-LICENSE"
+    }
+  }
+}
